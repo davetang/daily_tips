@@ -2370,3 +2370,7 @@
   tip: 'Run `command ls` to skip any alias or shell function named `ls` and run the real program.'
   explanation: '`command` is built into bash and zsh: it ignores aliases and functions with the name that follows and runs the program from your PATH. With `alias ls=''ls -F''`, `ls -d /tmp` prints `/tmp/` but `command ls -d /tmp` prints `/tmp`. It helps when an alias adds options you don''t want, or when a startup file or tool has replaced a command with a wrapper function that misbehaves, and it works the same for any command, such as `command ssh` or `command grep`.'
   tags: [shell, bash]
+- date: 2026-11-28
+  tip: 'Tacit knowledge is what you know but cannot fully put into words: "we can know more than we can tell".'
+  explanation: 'The phrase is Michael Polanyi''s, from his 1966 book The Tacit Dimension, and his example is a face: you can pick out someone you know among thousands, yet you could not describe them well enough for a stranger to do the same. Expert work is full of this, such as telling a failed RNA-seq library from one glance at a QC plot. It is the part of a skill that a manual or a methods section leaves out.'
+  tags: [learning]
