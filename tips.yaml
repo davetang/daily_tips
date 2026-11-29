@@ -2374,3 +2374,7 @@
   tip: 'Tacit knowledge is what you know but cannot fully put into words: "we can know more than we can tell".'
   explanation: 'The phrase is Michael Polanyi''s, from his 1966 book The Tacit Dimension, and his example is a face: you can pick out someone you know among thousands, yet you could not describe them well enough for a stranger to do the same. Expert work is full of this, such as telling a failed RNA-seq library from one glance at a QC plot. It is the part of a skill that a manual or a methods section leaves out.'
   tags: [learning]
+- date: 2026-11-29
+  tip: 'Run `gh status` to see your assigned issues, review requests and mentions across every repo in one list.'
+  explanation: '`gh status` collects what the GitHub dashboard and notifications page show into one summary in your terminal: issues and pull requests assigned to you, reviews requested from you, comments that mention you, and new activity in repos you watch. It looks across all your repos, so you can run it from any directory, and each entry is labelled with its repo and number (such as `owner/repo#42`) so you know where to look next. Add `-o my-org` to see only one organization, or `-e owner/busy-repo` to hide a noisy repo.'
+  tags: [git]
