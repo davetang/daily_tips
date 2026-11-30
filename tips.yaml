@@ -2382,3 +2382,7 @@
   tip: 'Add `/?` to any cmd.exe command to see its help, as in `dir /?`, where Bash would use `--help` or `man`.'
   explanation: 'cmd.exe has no `man` pages: each command prints its own usage when you give it `/?`, and `help` on its own lists the common commands with a one-line description of each. Options are letters after a slash rather than a dash, so `dir /?` is where you learn that `dir /s` also lists subfolders and `dir /o-d` sorts newest first.'
   tags: [windows, cmd]
+- date: 2026-12-01
+  tip: 'In cmd.exe, use `dir` for `ls`, `type` for `cat`, `where` for `which` and `cls` for `clear`.'
+  explanation: 'These are the commands you need first after logging in to a Windows machine. `type notes.txt` prints the file like `cat`, and `where python` lists every `python` program cmd.exe can find, in the order it would pick them, starting with the current folder (cmd.exe looks there before PATH, unlike Bash). `findstr /i error log.txt` covers the everyday use of `grep -i error log.txt`.'
+  tags: [windows, cmd]
