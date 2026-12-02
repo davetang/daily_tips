@@ -2386,3 +2386,7 @@
   tip: 'In cmd.exe, use `dir` for `ls`, `type` for `cat`, `where` for `which` and `cls` for `clear`.'
   explanation: 'These are the commands you need first after logging in to a Windows machine. `type notes.txt` prints the file like `cat`, and `where python` lists every `python` program cmd.exe can find, in the order it would pick them, starting with the current folder (cmd.exe looks there before PATH, unlike Bash). `findstr /i error log.txt` covers the everyday use of `grep -i error log.txt`.'
   tags: [windows, cmd]
+- date: 2026-12-02
+  tip: 'In Vim with the Fugitive plugin, run `:Gdiffsplit` and press `do` on a change to revert it.'
+  explanation: '`:Gdiffsplit` opens the staged version of the file (the last commit, if nothing is staged) beside your file and puts the cursor in it. Press `Ctrl-w w` to move to your file, `]c` to jump to the next change, then `do` ("diff obtain", short for `:diffget`) to replace that block with the old lines. Save with `:w` to keep the revert, or press `u` to undo it.'
+  tags: [vim, git]
