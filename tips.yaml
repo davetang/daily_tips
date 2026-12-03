@@ -2390,3 +2390,7 @@
   tip: 'In Vim with the Fugitive plugin, run `:Gdiffsplit` and press `do` on a change to revert it.'
   explanation: '`:Gdiffsplit` opens the staged version of the file (the last commit, if nothing is staged) beside your file and puts the cursor in it. Press `Ctrl-w w` to move to your file, `]c` to jump to the next change, then `do` ("diff obtain", short for `:diffget`) to replace that block with the old lines. Save with `:w` to keep the revert, or press `u` to undo it.'
   tags: [vim, git]
+- date: 2026-12-03
+  tip: 'In a Makefile, write `target1 target2 &: prereq1 prereq2` so one recipe run builds both targets.'
+  explanation: 'With a plain `:` Make treats each target as a separate rule, so a recipe that writes both files runs twice (once for `target1`, once for `target2`), and with `make -j` the two runs can collide. The `&:` makes them a grouped target: Make runs the recipe once, knows it updated both, and prints `make: ''target2'' is up to date.` Grouped targets need GNU Make 4.3 or later (check with `make --version`).'
+  tags: [make]
