@@ -2394,3 +2394,7 @@
   tip: 'In a Makefile, write `target1 target2 &: prereq1 prereq2` so one recipe run builds both targets.'
   explanation: 'With a plain `:` Make treats each target as a separate rule, so a recipe that writes both files runs twice (once for `target1`, once for `target2`), and with `make -j` the two runs can collide. The `&:` makes them a grouped target: Make runs the recipe once, knows it updated both, and prints `make: ''target2'' is up to date.` Grouped targets need GNU Make 4.3 or later (check with `make --version`).'
   tags: [make]
+- date: 2026-12-04
+  tip: '`match(x, table)` returns only the first position where each value occurs, so it can never find duplicates.'
+  explanation: 'With `ids <- c("a", "b", "a", "c", "a")`, `match("a", ids)` prints `1`, not `1 3 5`: it stops at the first hit and the later copies are invisible to it. It returns one position per element of `x`, so the result is always the same length as `x` and has no room for a second match. Use `which(ids == "a")` to get every position, which prints `1 3 5`.'
+  tags: [rstats]
