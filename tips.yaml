@@ -2398,3 +2398,7 @@
   tip: '`match(x, table)` returns only the first position where each value occurs, so it can never find duplicates.'
   explanation: 'With `ids <- c("a", "b", "a", "c", "a")`, `match("a", ids)` prints `1`, not `1 3 5`: it stops at the first hit and the later copies are invisible to it. It returns one position per element of `x`, so the result is always the same length as `x` and has no room for a second match. Use `which(ids == "a")` to get every position, which prints `1 3 5`.'
   tags: [rstats]
+- date: 2026-12-05
+  tip: 'In cmd.exe, run `shutdown /s /t 0` to shut Windows down immediately.'
+  explanation: '`/s` means shut down and `/t 0` sets the countdown to zero seconds; without `/t`, Windows shows a warning and waits 30 seconds first. Swap `/s` for `/r` to restart instead (`shutdown /r /t 0`), or run `shutdown /l` to sign out.'
+  tags: [windows, cmd]
