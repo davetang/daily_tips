@@ -2402,3 +2402,7 @@
   tip: 'In cmd.exe, run `shutdown /s /t 0` to shut Windows down immediately.'
   explanation: '`/s` means shut down and `/t 0` sets the countdown to zero seconds; without `/t`, Windows shows a warning and waits 30 seconds first. Swap `/s` for `/r` to restart instead (`shutdown /r /t 0`), or run `shutdown /l` to sign out.'
   tags: [windows, cmd]
+- date: 2026-12-06
+  tip: 'From cmd.exe, type `wsl ~` to open your default Linux distro in your Linux home directory.'
+  explanation: 'Plain `wsl` opens a Linux shell in the folder you were already in, so starting from `C:\Users\dave` lands you in `/mnt/c/Users/dave` on the Windows drive. Adding `~` starts the shell in your Linux home, `/home/dave`, where your Linux files live. Type `exit` to return to the cmd.exe prompt.'
+  tags: [windows, cmd]
