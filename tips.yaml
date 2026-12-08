@@ -2410,3 +2410,7 @@
   tip: 'In cmd.exe, use `tasklist` for `ps` and `taskkill /im notepad.exe /f` for `pkill`.'
   explanation: '`tasklist` prints every running program with its process ID (PID) and memory use, and `tasklist | findstr /i chrome` narrows the list down. `taskkill /im notepad.exe` asks every program with that name to close, `/f` forces it like `kill -9`, and `taskkill /pid 1234 /f` stops just one process.'
   tags: [windows, cmd]
+- date: 2026-12-08
+  tip: 'In R, slice cells out of a Cell Ranger `.h5` with `rhdf5::h5read()` on `matrix/indptr`, then `data` and `indices`.'
+  explanation: 'The counts are stored one barcode at a time, and `matrix/indptr` records where each cell starts in `matrix/data` (the counts) and `matrix/indices` (the gene row numbers). `ptr <- h5read(f, "matrix/indptr", index = list(101:201))` gets the offsets for cells 101 to 200, then `h5read(f, "matrix/data", start = ptr[1] + 1, count = ptr[101] - ptr[1])` reads only their counts. The offsets are zero-based, hence the `+ 1`, and `matrix/indices` is read the same way.'
+  tags: [bioinformatics, rstats]
