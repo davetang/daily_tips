@@ -2422,3 +2422,7 @@
   tip: 'After `FindMultiModalNeighbors()`, pass `graph.name = "wsnn"` to `FindClusters()` or it clusters on RNA alone.'
   explanation: 'Seurat''s `FindClusters()` defaults to the graph named after the default assay, `RNA_snn`, which `FindNeighbors()` builds from the RNA PCA. If that graph exists, clustering runs on it without complaint and ignores the joint graph; if it does not, you get `Provided graph.name not present in Seurat object`. Check the new metadata column: `wsnn_res.0.8` is the joint clustering and `RNA_snn_res.0.8` is RNA only.'
   tags: [rstats, bioinformatics]
+- date: 2026-12-11
+  tip: 'Pluralistic ignorance: most of a group privately rejects a norm, yet each member assumes the others accept it.'
+  explanation: 'People judge themselves by their private feelings but judge others by what they do in public, so everyone reads the group''s silence or compliance as real agreement. The classic case is a lecturer asking "Any questions?": confused students stay quiet, see that nobody else asks, and each concludes they are the only one lost. Daniel Katz and Floyd Allport first used the term in their 1931 study of Syracuse University students.'
+  tags: [science, decision-making]
