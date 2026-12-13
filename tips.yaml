@@ -2434,3 +2434,7 @@
   tip: 'When someone quotes a "p(doom)", ask what counts as doom, by when, and who was asked.'
   explanation: '"p(doom)" is shorthand for the probability that AI causes an existential catastrophe, but people mean different things by it. In a December 2024 survey, the median AI researcher gave a 10% chance of human extinction "or similarly permanent and severe disempowerment", with no deadline. A mid-2026 survey asked instead about AI killing more than 10% of people within five years: the median chance of that happening by 2100 was 5% among experts, 2.4% among superforecasters (people with a strong forecasting record) and 7% among the public. None of these is the chance of extinction alone, and all are judgements, not measurements.'
   tags: [llm, statistics]
+- date: 2026-12-14
+  tip: 'Gradual disempowerment: AI could cost humanity its future without any takeover, one sensible handover at a time.'
+  explanation: 'A 2025 paper by Jan Kulveit and colleagues argues that economies, governments and culture serve people partly because they need people to work, vote and take part. If AI replaces that participation step by step, the need to serve us weakens too, even if no AI ever turns hostile. The end point could be a loss of human influence that cannot be reversed, which counts as an existential risk even if everyone survives. So watch what we hand over, not only what AI might seize.'
+  tags: [llm, science]
