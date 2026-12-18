@@ -2446,3 +2446,7 @@
   tip: 'Over SSH to Windows, turn on automatic sign-in with Sysinternals: `Autologon64.exe user . "password" /accepteula`.'
   explanation: 'Autologon is not built into Windows, so download it first with `curl -LO https://download.sysinternals.com/files/AutoLogon.zip` and unpack it with `tar -xf AutoLogon.zip` (Windows 10 and 11 include both). The arguments are the user name, the domain (`.` means an account on this computer) and the password you would type at the sign-in screen, not your PIN; run it from an administrator account. Autologon stores the password encrypted, unlike the plain-text `DefaultPassword` registry value, but anyone at the keyboard gets your desktop after a restart, so keep it to machines only you can reach.'
   tags: [windows, ssh, cmd]
+- date: 2026-12-17
+  tip: 'Press `Ctrl+G` in the Codex composer to write a long prompt in vi, or whatever editor `$VISUAL` names.'
+  explanation: 'Codex opens the editor set in `VISUAL`, or `EDITOR` when `VISUAL` is not set, so `export VISUAL=vi` in `~/.bashrc` gets you vi. A prompt with several steps, a pasted traceback and some code is much easier to arrange with real editing commands. Save and quit, and the text returns to the composer ready to send.'
+  tags: [llm, codex]
