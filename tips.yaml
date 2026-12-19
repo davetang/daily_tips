@@ -2454,3 +2454,7 @@
   tip: 'Pipe output into `codex exec` for a one-off answer: `Rscript analysis.R 2>&1 | codex exec "why did this fail?"`.'
   explanation: '`codex exec` runs Codex non-interactively: it reads the piped text with your prompt, does the task and exits. The `2>&1` sends error messages down the pipe too, since that is usually what you want explained. Progress goes to stderr and only the final answer to stdout, so adding `> answer.md` saves just the answer.'
   tags: [llm, codex]
+- date: 2026-12-19
+  tip: 'Checksum every file below the current directory: `find . -type f ! -name md5sums.txt -print0 | sort -z | xargs -0 md5sum > md5sums.txt`.'
+  explanation: '`-print0`, `sort -z` and `xargs -0` pass the file names separated by null bytes, so names containing spaces or quotes arrive intact. `sort -z` also fixes the order (`find` alone lists files in whatever order the file system returns them), so two lists of the same tree can be compared with `diff`. `! -name md5sums.txt` skips the output file: the shell creates it as the pipeline starts, so `find` could otherwise list it and record the checksum of a half-written file. Later, or after copying the tree elsewhere, run `md5sum -c md5sums.txt` in the same directory to recheck every file: it prints `./path: OK` or `./path: FAILED` for each one.'
+  tags: [shell, linux]
