@@ -2458,3 +2458,7 @@
   tip: 'Checksum every file below the current directory: `find . -type f ! -name md5sums.txt -print0 | sort -z | xargs -0 md5sum > md5sums.txt`.'
   explanation: '`-print0`, `sort -z` and `xargs -0` pass the file names separated by null bytes, so names containing spaces or quotes arrive intact. `sort -z` also fixes the order (`find` alone lists files in whatever order the file system returns them), so two lists of the same tree can be compared with `diff`. `! -name md5sums.txt` skips the output file: the shell creates it as the pipeline starts, so `find` could otherwise list it and record the checksum of a half-written file. Later, or after copying the tree elsewhere, run `md5sum -c md5sums.txt` in the same directory to recheck every file: it prints `./path: OK` or `./path: FAILED` for each one.'
   tags: [shell, linux]
+- date: 2026-12-20
+  tip: 'Restart your shell with `exec zsh`, not `zsh`, to avoid nesting one shell inside another.'
+  explanation: '`exec zsh` replaces the current shell with a fresh one, in the same window and directory. Plain `zsh` starts a second shell inside the first, so you have to type `exit` twice to leave.'
+  tags: [zsh, shell]
