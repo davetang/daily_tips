@@ -2462,3 +2462,7 @@
   tip: 'Restart your shell with `exec zsh`, not `zsh`, to avoid nesting one shell inside another.'
   explanation: '`exec zsh` replaces the current shell with a fresh one, in the same window and directory. Plain `zsh` starts a second shell inside the first, so you have to type `exit` twice to leave.'
   tags: [zsh, shell]
+- date: 2026-12-21
+  tip: 'In OpenCode, ask a quick side question with `/btw`, such as `/btw what does that regex match?`.'
+  explanation: 'The model answers from the conversation so far, but neither the question nor the answer is added to it, so later prompts are not affected. The answer opens in its own window, where `c` copies it. It cannot run commands or open files, so keep it for things the session already knows about.'
+  tags: [llm, opencode]
