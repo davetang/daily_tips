@@ -2470,3 +2470,7 @@
   tip: 'See your GitHub repo''s traffic: `gh api repos/{owner}/{repo}/traffic/views --jq ''"\(.count) views, \(.uniques) unique visitors"''`.'
   explanation: 'Run it inside a clone of a repo you can push to, and type `{owner}/{repo}` literally: `gh` fills them in from the current directory. It covers only the last 14 days and prints one line, such as `173 views, 12 unique visitors`. Without the `--jq` part you get the full JSON, including a count for each day.'
   tags: [git]
+- date: 2026-12-23
+  tip: 'Try Podman with the Docker commands you already know: `alias docker=podman`.'
+  explanation: 'Podman copies the Docker command line, so `run`, `ps`, `build` and `exec` work the same way and it builds from an ordinary `Dockerfile`. The difference is underneath: `docker run` normally asks a background service running as root to start the container, while `podman run` starts it directly under your own account. There is no service to keep running and no `docker` group to join, which matters because membership of that group amounts to root access on the host.'
+  tags: [podman, docker]
