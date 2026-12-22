@@ -2466,3 +2466,7 @@
   tip: 'In OpenCode, ask a quick side question with `/btw`, such as `/btw what does that regex match?`.'
   explanation: 'The model answers from the conversation so far, but neither the question nor the answer is added to it, so later prompts are not affected. The answer opens in its own window, where `c` copies it. It cannot run commands or open files, so keep it for things the session already knows about.'
   tags: [llm, opencode]
+- date: 2026-12-22
+  tip: 'See your GitHub repo''s traffic: `gh api repos/{owner}/{repo}/traffic/views --jq ''"\(.count) views, \(.uniques) unique visitors"''`.'
+  explanation: 'Run it inside a clone of a repo you can push to, and type `{owner}/{repo}` literally: `gh` fills them in from the current directory. It covers only the last 14 days and prints one line, such as `173 views, 12 unique visitors`. Without the `--jq` part you get the full JSON, including a count for each day.'
+  tags: [git]
