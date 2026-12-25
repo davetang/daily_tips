@@ -2478,3 +2478,7 @@
   tip: 'In Podman, drop the Docker habit of adding `--user $(id -u):$(id -g)` to bind mounts.'
   explanation: 'When you run Podman without `sudo`, root inside the container is your own account on the host, so `podman run --rm -v "$PWD":/work -w /work docker.io/library/debian touch out.txt` leaves an `out.txt` owned by you, not by root. Adding `--user 1000:1000` makes things worse: every other container UID maps to a spare host UID set aside for you in `/etc/subuid`, such as 100999, which usually cannot write to your directory.'
   tags: [podman, docker]
+- date: 2026-12-25
+  tip: 'Look up your public IPv4 address with `curl -4 https://ifconfig.co`.'
+  explanation: 'It prints one line: the address that websites see your traffic coming from, such as `203.0.113.7`. This usually differs from what `ip addr` shows, because a home or office router gives your machine a private address and swaps in its own public one on the way out. `-4` makes `curl` connect over IPv4; without it, you may get your IPv6 address instead on a network that has both.'
+  tags: [linux, networking]
