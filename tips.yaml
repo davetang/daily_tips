@@ -2482,3 +2482,7 @@
   tip: 'Look up your public IPv4 address with `curl -4 https://ifconfig.co`.'
   explanation: 'It prints one line: the address that websites see your traffic coming from, such as `203.0.113.7`. This usually differs from what `ip addr` shows, because a home or office router gives your machine a private address and swaps in its own public one on the way out. `-4` makes `curl` connect over IPv4; without it, you may get your IPv6 address instead on a network that has both.'
   tags: [linux, networking]
+- date: 2026-12-26
+  tip: 'Test your Bash scripts with `bats`, the Bash Automated Testing System.'
+  explanation: 'You write small tests that run a command and check what happened, and `bats` tells you which passed and which failed. A test in `greet.bats` can be one line: `@test "greets by name" { [ "$(./greet.sh Ana)" = "Hello, Ana" ]; }`. Run `bats greet.bats` and it prints `✓ greets by name`, or `✗` and the line that failed. It works for any command-line program, not only Bash scripts; install it with `sudo apt install bats` or `brew install bats-core`.'
+  tags: [bash, shell]
