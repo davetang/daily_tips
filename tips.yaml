@@ -2484,5 +2484,9 @@
   tags: [linux, networking]
 - date: 2026-12-26
   tip: 'Test your Bash scripts with `bats`, the Bash Automated Testing System.'
-  explanation: 'You write small tests that run a command and check what happened, and `bats` tells you which passed and which failed. A test in `greet.bats` can be one line: `@test "greets by name" { [ "$(./greet.sh Ana)" = "Hello, Ana" ]; }`. Run `bats greet.bats` and it prints `✓ greets by name`, or `✗` and the line that failed. It works for any command-line program, not only Bash scripts; install it with `sudo apt install bats` or `brew install bats-core`.'
+  explanation: 'You write small tests that run a command and check what happened, and `bats` tells you which passed and which failed. A test in `greet.bats` can be one line: `@test "greets by name" { [ "$(./greet.sh Ana)" = "Hello, Ana" ]; }`. Run `bats greet.bats` and it ends with `1 test, 0 failures`, or shows the line that failed. It works for any command-line program, not only Bash scripts; install it with `sudo apt install bats` or `brew install bats-core`.'
+  tags: [bash, shell]
+- date: 2026-12-27
+  tip: 'Read a `bats` test as a Bash function run under `set -e`: if every command succeeds, the test passes.'
+  explanation: 'Everything between the braces of `@test "name" { ... }` is ordinary Bash, and a check is just a command that can fail, such as the `[ ... ]` you already use with `if`. To see it work, save `@test "sorts numbers" { [ "$(printf ''10\n9\n'' | sort | head -n 1)" = 9 ]; }` as `demo.bats` and run `bats demo.bats`. It shows the line that failed and ends with `1 test, 1 failure`, because plain `sort` compares text and puts 10 before 9. Change `sort` to `sort -n`, run it again, and you get `1 test, 0 failures`.'
   tags: [bash, shell]
