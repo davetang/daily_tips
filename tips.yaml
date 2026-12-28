@@ -2490,3 +2490,7 @@
   tip: 'Read a `bats` test as a Bash function run under `set -e`: if every command succeeds, the test passes.'
   explanation: 'Everything between the braces of `@test "name" { ... }` is ordinary Bash, and a check is just a command that can fail, such as the `[ ... ]` you already use with `if`. To see it work, save `@test "sorts numbers" { [ "$(printf ''10\n9\n'' | sort | head -n 1)" = 9 ]; }` as `demo.bats` and run `bats demo.bats`. It shows the line that failed and ends with `1 test, 1 failure`, because plain `sort` compares text and puts 10 before 9. Change `sort` to `sort -n`, run it again, and you get `1 test, 0 failures`.'
   tags: [bash, shell]
+- date: 2026-12-28
+  tip: 'Build an AI agent only when you cannot list the steps in advance; if you can, write a script.'
+  explanation: 'An agent is a language model using tools in a loop: it takes an action, such as reading a file or running a command, looks at the result and decides what to do next until the task is done. That freedom suits open-ended jobs, such as finding out why a pipeline failed. It also makes each run slower, more expensive and less predictable, so fixed steps such as align, sort and index belong in a script, which can still call a model for the one step that needs judgement.'
+  tags: [llm, best-practice]
