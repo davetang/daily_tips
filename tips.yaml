@@ -2494,3 +2494,7 @@
   tip: 'Build an AI agent only when you cannot list the steps in advance; if you can, write a script.'
   explanation: 'An agent is a language model using tools in a loop: it takes an action, such as reading a file or running a command, looks at the result and decides what to do next until the task is done. That freedom suits open-ended jobs, such as finding out why a pipeline failed. It also makes each run slower, more expensive and less predictable, so fixed steps such as align, sort and index belong in a script, which can still call a model for the one step that needs judgement.'
   tags: [llm, best-practice]
+- date: 2026-12-29
+  tip: 'Give a coding agent a command that proves the job is done, such as `pytest`, not only a description of the job.'
+  explanation: 'An agent stops when the work looks finished to it, and without a test to run, looking finished is all it has to go on. Given a command that passes or fails, it can run it, read the error, fix the code and try again without you. For example, end your request with: "Run `pytest tests/test_parser.py` and keep going until it passes. Do not edit the tests." The last sentence matters because changing the test is often the easiest way to make it pass.'
+  tags: [llm, best-practice]
