@@ -2506,3 +2506,7 @@
   tip: 'Try test-driven development: write a test that fails, then write the code that makes it pass.'
   explanation: 'Work in small steps: write a test for the next thing the code should do, run it to see it fail, write just enough code to pass, then tidy up and run it again. For a function that returns the fraction of a DNA sequence that is G or C, you would write `assert gc("GGAT") == 0.5` before `gc()` exists. Seeing it fail matters because a test that passes before the code is written is not checking that code.'
   tags: [best-practice, python]
+- date: 2027-01-01
+  tip: 'Word a resolution as something to do, not something to give up: "eat an apple at 3pm", not "stop snacking".'
+  explanation: '"Stop snacking" does not tell you what to do when you want a snack, and "eat an apple at 3pm" does. In a Swedish study of New Year''s resolutions (Oscarsson and colleagues, 2020), 59% of people who had resolved to do something said a year later that they were largely keeping to it, against 47% of those who had resolved to quit or avoid something, counting only people who replied. Treat that as a hint, not proof: most weight-loss goals were of the second kind, so the goal itself may matter as much as the wording. People who were told to word their goals this way, along with other advice, did no better than those given no support.'
+  tags: [self-help, habits]
