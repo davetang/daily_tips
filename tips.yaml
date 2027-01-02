@@ -2510,3 +2510,7 @@
   tip: 'Word a resolution as something to do, not something to give up: "eat an apple at 3pm", not "stop snacking".'
   explanation: '"Stop snacking" does not tell you what to do when you want a snack, and "eat an apple at 3pm" does. In a Swedish study of New Year''s resolutions (Oscarsson and colleagues, 2020), 59% of people who had resolved to do something said a year later that they were largely keeping to it, against 47% of those who had resolved to quit or avoid something, counting only people who replied. Treat that as a hint, not proof: most weight-loss goals were of the second kind, so the goal itself may matter as much as the wording. People who were told to word their goals this way, along with other advice, did no better than those given no support.'
   tags: [self-help, habits]
+- date: 2027-01-02
+  tip: 'Have a new session review AI-written code: `git diff main | claude -p "find bugs in this diff"`.'
+  explanation: 'The session that wrote the code still has its own reasoning in front of it, so it is likely to accept the same wrong assumption again. A new session sees only the code, as a colleague would. `claude -p` reads the piped diff, prints one answer and exits; `codex exec` can be used the same way. Add "skip style, report only what gives wrong results", because a reviewer asked to find problems will nearly always find something.'
+  tags: [llm, best-practice]
